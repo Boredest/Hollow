@@ -53,7 +53,7 @@ public class GameManager : MonoBehaviour
 
         m_CurrentLevel = 1;
         m_FoodAmount = 20;
-        m_FoodLabel.text = "Food : " + m_FoodAmount;
+        m_FoodLabel.text = "Health : " + m_FoodAmount;
 
         BoardManager.Clean();
         BoardManager.Init();
@@ -71,7 +71,7 @@ public class GameManager : MonoBehaviour
     public void ChangeFood(int amount)
     {
         m_FoodAmount += amount;
-        m_FoodLabel.text = "Food : " + m_FoodAmount;
+        m_FoodLabel.text = "Health : " + m_FoodAmount;
 
         if (m_FoodAmount <= 0)
         {

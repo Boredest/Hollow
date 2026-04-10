@@ -47,4 +47,5 @@ MonoBehaviour:
   ObstacleTiles:
   - {fileID: 11400000, guid: ee1a706896769204492917e0861f22ef, type: 2}
   - {fileID: 11400000, guid: 7a54edcffea2371428119993915ed7d2, type: 2}
+  - {fileID: 11400000, guid: c22e2b2adb94f7f4d9547ab6693525b0, type: 2}
   MaxHealth: 3

@@ -3,7 +3,7 @@ using UnityEngine.Tilemaps;
 public class WallObject : CellObject
 {
 
-    public Tile[] ObstacleTiles = new Tile[2];
+    public Tile[] ObstacleTiles = new Tile[3];
     public int MaxHealth = 3;
 
     private int m_HealthPoint;

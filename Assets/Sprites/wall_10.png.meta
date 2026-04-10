@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a5c488c4e3715874e81f86f9b4ed69b4
+guid: f2c88ed301a393542912718d6a7e3fdd
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8181600242175671495
-    second: exit_tile_002_0
+      213: 2320407848158144917
+    second: wall_10_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: exit_tile_002_0
+      name: wall_10_0
       rect:
         serializedVersion: 2
         x: 0
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7cc71218212ea8170800000000000000
-      internalID: 8181600242175671495
+      spriteID: 599ae73d4aeb33020800000000000000
+      internalID: 2320407848158144917
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      exit_tile_002_0: 8181600242175671495
+      wall_10_0: 2320407848158144917
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

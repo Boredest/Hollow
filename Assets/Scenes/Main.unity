@@ -345,7 +345,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: bc7a91c060e522b4cb7667b9aac09bc7, type: 2}
   - {fileID: 11400000, guid: bc7a91c060e522b4cb7667b9aac09bc7, type: 2}
   WallTiles:
-  - {fileID: 11400000, guid: 7c139eab16a92f5499593045bd9160d9, type: 2}
+  - {fileID: 11400000, guid: 65ac42af7704c3c4b8d6f3559c4e8e25, type: 2}
+  - {fileID: 11400000, guid: 6c4898cca38c02447aff7a83997a9a4c, type: 2}
+  CornerRuleTiles: {fileID: 11400000, guid: d2a5c4287f789cf469ba87e1aa92f920, type: 2}
   FoodPrefab: {fileID: 1304057106030041290, guid: fa6598609ce38cf48b29fc197d9d7f9f, type: 3}
   WallPrefab: {fileID: 9045440355446570116, guid: 67c1dd9642574494eb367bc610cf32e2, type: 3}
   ExitCellPrefab: {fileID: 3501550578765408243, guid: dc6f2356643b4d94fbfbaea6329008fe, type: 3}

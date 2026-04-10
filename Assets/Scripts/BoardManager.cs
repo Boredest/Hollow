@@ -20,6 +20,8 @@ public class BoardManager : MonoBehaviour
     public Tile[] GroundTiles;
     public Tile[] WallTiles;
 
+    public RuleTile CornerRuleTiles;
+
     public CellObject FoodPrefab;
     public CellObject WallPrefab;
   
@@ -40,23 +42,26 @@ public class BoardManager : MonoBehaviour
         {
             for (int x = 0; x < Width; ++x)
             {
-                Tile tile;
+                
+                TileBase tileToPlace;
                 m_BoardData[x, y] = new CellData();
                 //Generate boundary
                 if (x == 0 || y == 0 || x == Width - 1 || y == Height - 1)
                 {
-                    tile = WallTiles[Random.Range(0, WallTiles.Length)];
+                    //tile = WallTiles[Random.Range(0, WallTiles.Length)];
+                    tileToPlace = CornerRuleTiles;
                     m_BoardData[x, y].Passable = false;
                 }
                 //Ground
                 else
                 {
-                    tile = GroundTiles[Random.Range(0, GroundTiles.Length)];
+                    tileToPlace = GroundTiles[Random.Range(0, GroundTiles.Length)];
+                    
                     m_BoardData[x, y].Passable = true;
                     m_EmptyCellsList.Add(new Vector2Int(x, y));
                 }
 
-                m_Tilemap.SetTile(new Vector3Int(x, y, 0), tile);
+                m_Tilemap.SetTile(new Vector3Int(x, y, 0), tileToPlace);
             }
         }
 
